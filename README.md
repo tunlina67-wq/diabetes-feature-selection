@@ -16,3 +16,4 @@ accuracy / precision / recall / F1, Wilcoxon signed-rank test with Bonferroni co
 
 ![Data overview](page1_overview.png)
 ![Model results](page2_results.png)
+Full paper: Feature_Selection_Diabetes_Paper_v15.pdf.
